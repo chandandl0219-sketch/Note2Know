@@ -2,10 +2,10 @@
 Django settings for note2know project.
 """
 
+import dj_database_url
 import os
 from pathlib import Path
 from dotenv import load_dotenv
-
 load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
